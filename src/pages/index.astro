@@ -1,0 +1,10 @@
+---
+import Layout from '../layouts/Layout.astro';
+import StarWarsIntro from '../components/StarWarsIntro.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<Layout title="Arthur Mandé — Portfolio 2026" immersive>
+	<StarWarsIntro projectsHref={`${base}/projets/`} />
+</Layout>
